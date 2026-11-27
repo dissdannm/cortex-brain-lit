@@ -5,6 +5,16 @@
 
 ---
 
+## 在线访问
+
+- **GitHub Pages**：https://dissdannm.github.io/cortex-brain-lit/
+- **备份分享链接**：https://cortex-brain-lit.app.workbuddy.host/?sharecode=AE64VW6CW6
+
+> 页面纯静态，无需后端。浏览器需能访问 `europepmc.org` 才能使用「文献入库」的实时拉取；
+> 受限时可用该页的「用库内记录看流程」核对归类呈现。
+
+---
+
 ## 1. 它要解决的问题
 
 通用检索（包括让大模型读题名+摘要做关键词匹配）有三个结构性短板：
