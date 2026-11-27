@@ -7,7 +7,7 @@ export default function GalaxyView({ cortex, onUseInSearch }: { cortex: Cortex; 
   const { index, cov, corpus, docs } = cortex;
   const [selected, setSelected] = useState<string | null>(null);
   const [onlyCovered, setOnlyCovered] = useState(false);
-  const [deep, setDeep] = useState(3);
+  const [deep, setDeep] = useState(4);
 
   const galaxyNodes = useMemo(() => {
     if (!index) return [];
@@ -55,10 +55,15 @@ export default function GalaxyView({ cortex, onUseInSearch }: { cortex: Cortex; 
                 拖动旋转，滚轮缩放，点击任意节点下钻。
               </div>
               <div className="node-stat">
-                <div><b>{galaxyNodes.length}</b><span>可见节点</span></div>
+                <div><b>{galaxyNodes.length}</b><span>{deep === 5 ? '全部节点' : '可见节点'}</span></div>
                 <div><b>{docs.length}</b><span>全库文献</span></div>
                 <div><b>{(cortex.stats?.coverageRate * 100 || 0).toFixed(0)}%</b><span>概念覆盖</span></div>
               </div>
+              {deep === 5 && (
+                <div style={{ fontSize: 10.5, color: 'var(--txt-3)', lineHeight: 1.7, marginTop: -4 }}>
+                  含 17 个一级类目下的全部 770 个可检索节点；1297 条教材知识点为末级语句，不参与匹配，故不入图。
+                </div>
+              )}
             </>
           )}
           {selNode && (
@@ -89,7 +94,7 @@ export default function GalaxyView({ cortex, onUseInSearch }: { cortex: Cortex; 
 
         <div className="hud-card hud-tr">
           <div className="seg">
-            {[2, 3, 4].map(d => (
+            {[2, 3, 4, 5].map(d => (
               <button key={d} className={deep === d ? 'on' : ''} onClick={() => setDeep(d)}>L{d}</button>
             ))}
           </div>
