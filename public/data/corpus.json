@@ -1,0 +1,1478 @@
+[
+{
+"pmid": "43032796",
+"year": 2026,
+"journal": "NeuroImage: Reports",
+"title": "Surface-based cortical morphometry in fibromyalgia reveals left temporal lobe thinning and dissociated thickness-area patterns: a FreeSurfer replication and extension study.",
+"doi": "10.1016/j.ynirp.2026.100434",
+"mesh": [],
+"abstract": "BackgroundFibromyalgia (FM) is a nociplastic pain disorder associated with structural brain changes. Surface-based cortical thickness analysis using FreeSurfer, enabling independent measurement of cortical thickness and surface area, has been applied to FM in only a small number of studies.MethodsWe applied FreeSurfer 7.4.1 to structural MRI from 20 women with FM and 20 age-matched healthy controls from OpenNeuro dataset ds001928"
+},
+{
+"pmid": "43022707",
+"year": 2026,
+"journal": "Discover Neuroscience",
+"title": "Prenatal disaster exposure alters associations between uncinate fasciculus development and adolescent emotional-behavioral functioning.",
+"doi": "10.1186/s13064-026-00350-w",
+"mesh": [],
+"abstract": "Prenatal exposure to maternal stress during natural disasters may alter neurodevelopmental trajectories, with long-term impacts for self-regulation. The uncinate fasciculus (UF), a frontolimbic white matter tract central to self-regulation, undergoes protracted maturation during adolescence and may be particularly sensitive to prenatal stress exposure."
+},
+{
+"pmid": "42825605",
+"year": 2026,
+"journal": "Pain",
+"title": "Brain gray matter changes across chronic pain trajectories: magnetic resonance imaging evidence from 35,000 individuals.",
+"doi": "10.1097/j.pain.0000000000004125",
+"mesh": [
+"Cerebral Cortex",
+"Magnetic Resonance Imaging",
+"Chronic Pain",
+"Gray Matter",
+"UK Biobank"
+],
+"abstract": "Chronic pain affects brain gray matter structure, but the magnitude, pattern, and reversibility of brain changes upon pain recovery remain unclear because of inconsistent findings from small-scale studies. We analyzed data from 35,052 UK Biobank participants who completed chronic pain assessments at 2 time points, approximately 9 years apart."
+},
+{
+"pmid": "42761904",
+"year": 2026,
+"journal": "NeuroImage: Reports",
+"title": "Investigating acute-to-subacute neuroanatomical outcomes and the role of sex and age in adolescent concussion: A PedCARE+MRI substudy.",
+"doi": "10.1016/j.ynirp.2026.100409",
+"mesh": [],
+"abstract": "Limited research has examined acute-to-subacute neuroanatomical trajectories following adolescent concussion. To investigate acute-to-subacute longitudinal changes in cortical thickness and subcortical volume following adolescent concussion, we compared neuroanatomical trajectories relative to orthopedic injury from 72 h to 4 weeks post-injury."
+},
+{
+"pmid": "43079184",
+"year": 2026,
+"journal": "Human Brain Mapping",
+"title": "A Data-Driven Method to Map the Functional Organisation of Human Brain White Matter.",
+"doi": "10.1002/hbm.70697",
+"mesh": [
+"Brain",
+"Nerve Net",
+"Diffusion Tensor Imaging",
+"Connectome",
+"White Matter"
+],
+"abstract": "The white matter (WM) of the brain is organised into axonal bundles that support long-range neural communication. Although diffusion MRI (dMRI) enables detailed mapping of these pathways through tractography, how WM pathways directly facilitate large-scale neural synchronisation remains poorly understood."
+},
+{
+"pmid": "43049552",
+"year": 2026,
+"journal": "Human Brain Mapping",
+"title": "Neurotransmitter and Transcriptomic Basis of Gray Matter Volume Abnormalities in Alzheimer's Disease: A Meta-Analysis.",
+"doi": "10.1002/hbm.70691",
+"mesh": [
+"Alzheimer Disease",
+"Neurotransmitter Agents",
+"Transcriptome",
+"Gray Matter"
+],
+"abstract": "Alzheimer's disease (AD), the commonest neurodegenerative disorder, is characterized by progressive cognitive decline. However, much remains unclear about brain morphological alterations in AD and the underlying molecular mechanisms. We conducted a whole-brain voxel-wise meta-analysis using Seed-based d Mapping with Permutation of Subject Images to identify consistent gray matter volume (GMV) alterations in AD."
+},
+{
+"pmid": "43049581",
+"year": 2026,
+"journal": "Human Brain Mapping",
+"title": "Data-Driven EEG-fMRI Fusion: From Multimodal Integration to Latent Neural Inference.",
+"doi": "10.1002/hbm.70696",
+"mesh": [
+"Brain",
+"Nerve Net",
+"Electroencephalography",
+"Multimodal Imaging"
+],
+"abstract": "Simultaneous electroencephalography (EEG) and functional magnetic resonance imaging (fMRI) capture neural dynamics across complementary temporal and spatial scales, but analyzing them jointly is difficult: the two modalities differ in measurement mechanisms, temporal resolution and signal-to-noise properties."
+},
+{
+"pmid": "42894601",
+"year": 2026,
+"journal": "Cognitive Neurodynamics",
+"title": "Sleep Stage Classification Across Heterogeneous EEG/EOG Channels with Multi-channel Differential Transformer.",
+"doi": "10.1007/s11571-026-10574-5",
+"mesh": [],
+"abstract": "Classification of sleep stages is essential for assessing sleep quality and diagnosing sleep disorders. However, manual inspection of EEG characteristics for each stage is time-consuming and prone to human error."
+},
+{
+"pmid": "43003371",
+"year": 2026,
+"journal": "NeuroImage",
+"title": "Broadband gamma-band EEG changes during magnetophosphene-inducing 20 Hz magnetic field stimulation.",
+"doi": "10.1016/j.neuroimage.2026.122323",
+"mesh": [
+"Brain",
+"Electroencephalography",
+"Visual Perception",
+"Transcranial Magnetic Stimulation"
+],
+"abstract": "Magnetophosphenes are visual percepts induced by extremely low-frequency magnetic fields, yet the EEG expression of suprathreshold magnetophosphene-inducing stimulation remains poorly characterized and is not reliably captured by classical low-frequency analyses."
+},
+{
+"pmid": "42988288",
+"year": 2026,
+"journal": "NeuroImage",
+"title": "Temporal coupling shapes the effects of prolonged muscle-tendon vibration on sensorimotor EEG activity during motor imagery.",
+"doi": "10.1016/j.neuroimage.2026.122330",
+"mesh": [
+"Muscles",
+"Tendons",
+"Electroencephalography",
+"Motor Activity",
+"Imagination",
+"Proprioception"
+],
+"abstract": "Motor imagery (MI) recruits sensorimotor networks overlapping those engaged during physical execution and represents a promising rehabilitation tool. While concurrent afferent stimulation enhances MI-related cortical engagement, the effects of prolonged proprioceptive conditioning remain unclear."
+},
+{
+"pmid": "42777494",
+"year": 2026,
+"journal": "Forensic Science International",
+"title": "Transcriptome-based postmortem interval prediction in the human dorsolateral prefrontal cortex using covariate-aware machine learning.",
+"doi": "10.1016/j.forsciint.2026.113146",
+"mesh": [
+"Prefrontal Cortex",
+"RNA, Messenger",
+"Gene Expression Profiling"
+],
+"abstract": "Accurate estimation of the postmortem interval (PMI) remains a persistent challenge in forensic medicine. While messenger RNA (mRNA) degradation kinetics represents a promising approach, individual variation and tissue heterogeneity complicate prediction in the human dorsolateral prefrontal cortex."
+},
+{
+"pmid": "42866727",
+"year": 2026,
+"journal": "IBRO Neuroscience Reports",
+"title": "Histopathology-correlated evaluation of magnetic resonance spectroscopy for high-grade glioma prediction: A small-scale neuro-oncology study with exploratory machine learning.",
+"doi": "10.1016/j.ibneur.2026.09.007",
+"mesh": [],
+"abstract": "High-grade gliomas are aggressive primary brain tumours that require timely and accurate preoperative assessment. Magnetic resonance spectroscopy provides non-invasive metabolic information that may support neuro-oncological lesion characterisation."
+},
+{
+"pmid": "42799560",
+"year": 2026,
+"journal": "Big Data",
+"title": "Neural Gas Network-Based Distinction Between Brain Cysts and Tumors from Magnetic Resonance Images Using a Hybrid Deep Learning Algorithm.",
+"doi": "10.1177/2167647x261490062",
+"mesh": [
+"Brain Neoplasms",
+"Magnetic Resonance Imaging",
+"Deep Learning",
+"Convolutional Neural Networks"
+],
+"abstract": "The early and accurate diagnosis of brain tumors is critically important, as timely intervention significantly reduces mortality and improves patient outcomes. While MRI is the preferred diagnostic tool, differentiating malignant brain tumors from cysts remains challenging."
+},
+{
+"pmid": "42774684",
+"year": 2026,
+"journal": "NeuroImage: Reports",
+"title": "Deep learning-based detection of focal cortical dysplasia in children: External validation of the MELD Graph and 3D-nnUNet pipelines.",
+"doi": "10.1016/j.ynirp.2026.100410",
+"mesh": [],
+"abstract": "Focal cortical dysplasias (FCDs) are among the most common structural causes of drug-resistant epilepsy in children. We externally validated two deep-learning approaches for FCD detection, MELD Graph and 3D-nnUNet, in a pediatric cohort."
+},
+{
+"pmid": "36762865",
+"year": 2023,
+"journal": "New England Journal of Medicine",
+"title": "Trial of Endovascular Thrombectomy for Large Ischemic Strokes.",
+"doi": "10.1056/nejmoa2214403",
+"mesh": [
+"Humans",
+"Ischemic Stroke",
+"Endovascular Procedures",
+"Thrombectomy"
+],
+"abstract": "Endovascular thrombectomy is standard treatment for large-vessel occlusion stroke, but its efficacy and safety in patients with large ischemic cores remain uncertain. This international randomized trial assigned patients with large ischemic infarcts to thrombectomy plus medical care or medical care alone."
+},
+{
+"pmid": "42744168",
+"year": 2026,
+"journal": "Brain Research",
+"title": "Integration of multi-omics Mendelian randomization, neuroimaging mediation, and functional validation identifies PYGL as a neuroprotective causal gene for stroke prognosis.",
+"doi": "10.1016/j.brainres.2026.150550",
+"mesh": [
+"Stroke",
+"Quantitative Trait Loci",
+"Mendelian Randomization Analysis",
+"Neuroimaging",
+"Neuroprotection"
+],
+"abstract": "Genetic variants associated with stroke prognosis remain poorly characterized at the functional level. We integrated summary-data-based Mendelian randomization with brain expression QTL data, Bayesian colocalization, and cell-type-specific analyses to identify causal genes for functional outcome after ischemic stroke."
+},
+{
+"pmid": "43041289",
+"year": 2026,
+"journal": "NeuroImage: Reports",
+"title": "Differential associations of contralesional and ipsilesional brain functional connectivity with lower-limb impairment after stroke.",
+"doi": "10.1016/j.ynirp.2026.100433",
+"mesh": [],
+"abstract": "Stroke may induce distinct plastic structural changes within the ipsilesional and contralesional hemispheres of the brain, leading to interhemispheric imbalances in cortical connectivity. Maximum joint range of motion impairments may also occur in the paretic limb."
+},
+{
+"pmid": "43038501",
+"year": 2026,
+"journal": "Neurology: Clinical Practice",
+"title": "Health-Related Quality of Life Across Neurologic Conditions: A Cross-Sectional Cohort Study Using Real-World Patient-Reported Outcomes.",
+"doi": "10.1212/cpj.0000000000200685",
+"mesh": [
+"Nervous System Diseases",
+"Multiple Sclerosis",
+"Quality of Life",
+"Stroke",
+"Patient Reported Outcome Measures"
+],
+"abstract": "Health-related quality of life is an important outcome within value-based care for patients with neurologic conditions. The American Academy of Neurology recommends PROMIS Global Health to assess stability or improvement over 1 year."
+},
+{
+"pmid": "43095666",
+"year": 2026,
+"journal": "PCN Reports",
+"title": "A case of dissociative disorder with attenuation of EEG alpha power during a depersonalization episode.",
+"doi": "10.1002/pcn5.70453",
+"mesh": [],
+"abstract": "Dissociative disorders are characterized by disruptions in consciousness, memory, identity, and perception. Similar symptoms can occur in patients with frontal lobe epilepsy. We report a patient with depersonalization attacks in whom EEG alpha power attenuated during the episode."
+},
+{
+"pmid": "43072787",
+"year": 2026,
+"journal": "Arquivos de Neuro-Psiquiatria",
+"title": "Clinical analysis of patients with refractory status epilepticus in a tertiary hospital in northern Ceará, Brazil: a case series.",
+"doi": "10.1055/s-0046-1829159",
+"mesh": [
+"Status Epilepticus",
+"Electroencephalography",
+"Hospital Mortality",
+"Drug Resistant Epilepsy"
+],
+"abstract": "Refractory status epilepticus (RSE) is a neurological emergency associated with high morbidity and mortality. We analyzed 21 patients hospitalized between 2023 and 2025 to characterize the clinical profile and identify predictors of in-hospital mortality."
+},
+{
+"pmid": "43061210",
+"year": 2026,
+"journal": "Neurosurgery Practice",
+"title": "Resection of Posterior Temporomesial Long-Term Epilepsy-Associated Tumors Through the Supracerebellar Transtentorial Approach: A Report of 2 Cases.",
+"doi": "10.1227/neuprac.0000000000000319",
+"mesh": [],
+"abstract": "Surgical resection of epileptogenic lesions involving the posterior temporomesial region is challenging due to approach-related risks to functional temporal-occipital structures. The supracerebellar transtentorial approach avoids approach-related injury to overlying functional networks."
+},
+{
+"pmid": "43044079",
+"year": 2026,
+"journal": "Neurology",
+"title": "Validation of the BASED Score as a Prognostic Biomarker for Refractory Epilepsy Following Treatment of Infantile Epileptic Spasms Syndrome.",
+"doi": "10.1212/wnl.0000000000218751",
+"mesh": [
+"Spasms, Infantile",
+"Anticonvulsants",
+"Electroencephalography",
+"Prognosis",
+"Drug Resistant Epilepsy"
+],
+"abstract": "Refractory epilepsy is common among children with a history of infantile epileptic spasms syndrome (IESS). The Burden of Amplitudes and Epileptiform Discharges (BASED) score is an interictal EEG rating scale; we tested whether a post-treatment score of 4/5 predicts refractory epilepsy."
+},
+{
+"pmid": "43041259",
+"year": 2026,
+"journal": "Epilepsy & Behavior Reports",
+"title": "Performance of the NightWatch seizure detection device on the leg compared to the standard arm placement: A pilot study.",
+"doi": "10.1016/j.ebr.2026.100903",
+"mesh": [],
+"abstract": "Nighttime monitoring is crucial for individuals with epilepsy, both to reduce the risk of injuries and to help prevent sudden unexpected death in epilepsy. NightWatch detects nocturnal seizures using heart rate and movement parameters; this pilot study tested lower-leg placement."
+},
+{
+"pmid": "43041216",
+"year": 2026,
+"journal": "Epilepsy & Behavior Reports",
+"title": "Forced normalization presenting with explosive aggressive behavior following bilateral deep brain stimulation of the anterior nucleus of the thalamus: A case report.",
+"doi": "10.1016/j.ebr.2026.100904",
+"mesh": [],
+"abstract": "Forced normalization (FN) is a rare phenomenon characterized by paradoxical emergence of psychiatric symptoms following successful seizure control and electroencephalographic improvement. We report FN with aggressive behavior after ANT-DBS for drug-resistant epilepsy."
+},
+{
+"pmid": "43038493",
+"year": 2026,
+"journal": "Neurology",
+"title": "Frequency-Specific Thalamocortical Network Dynamics During Focal Seizures in Humans.",
+"doi": "10.1212/wnl.0000000000218737",
+"mesh": [
+"Thalamus",
+"Cerebral Cortex",
+"Nerve Net",
+"Epilepsies, Partial",
+"Electroencephalography"
+],
+"abstract": "The thalamus is an emerging neuromodulation target in drug-resistant focal epilepsy because of its frequent ictal involvement. We characterized frequency-specific and directional thalamocortical dynamics across seizure evolution using stereoelectroencephalography."
+},
+{
+"pmid": "43031596",
+"year": 2026,
+"journal": "Neurology: Genetics",
+"title": "International Multicenter Retrospective Study on UBTF-Related Neurodevelopmental Disorder.",
+"doi": "10.1212/nxg.0000000000200447",
+"mesh": [],
+"abstract": "UBTF encodes the upstream binding transcription factor essential for rRNA synthesis. Dominantly acting pathogenic variants cause a broad childhood-onset neurodegenerative/neurodevelopmental spectrum whose genotype-phenotype correlation remains undefined."
+},
+{
+"pmid": "43066112",
+"year": 2026,
+"journal": "iScience",
+"title": "Organelle distribution and protein translation defects in radial glia cells with mutations in Eml1.",
+"doi": "10.1016/j.isci.2026.118200",
+"mesh": [],
+"abstract": "Cerebral cortical development depends on key neuronal progenitors that migrate to superficial regions. Mutations in EML1/Eml1, a microtubule-associated protein, lead to subcortical heterotopia in humans and mice, associated with intellectual disability and epilepsy."
+},
+{
+"pmid": "43074554",
+"year": 2026,
+"journal": "Annals of Medicine",
+"title": "An MRI-based diagnostic model for identifying amyloid- and tau-positive status in patients with dementia.",
+"doi": "10.1080/07853890.2026.2766017",
+"mesh": [
+"Dementia",
+"Alzheimer Disease",
+"tau Proteins",
+"Positron-Emission Tomography",
+"Magnetic Resonance Imaging",
+"Amyloid beta-Peptides"
+],
+"abstract": "The diagnosis and assessment of disease severity in Alzheimer's disease mainly rely on biomarkers from CSF analysis and PET imaging. Limited accessibility and high costs restrict widespread application; we built an MRI-based model to classify amyloid- and tau-positive status."
+},
+{
+"pmid": "42854625",
+"year": 2026,
+"journal": "Journal of the Neurological Sciences",
+"title": "Exploratory synergistic diagnostic value of CSF neurofilament light chain and topographic cortical atrophy in differentiating cerebral amyloid angiopathy from Alzheimer's disease - a pilot study.",
+"doi": "10.1016/j.jns.2026.126200",
+"mesh": [
+"Cerebral Amyloid Angiopathy",
+"Alzheimer Disease",
+"Atrophy",
+"Neurofilament Proteins",
+"Biomarkers"
+],
+"abstract": "Differentiating cerebral amyloid angiopathy from Alzheimer's disease in vivo is challenging due to overlapping amyloid pathology. We investigated whether integrating regional cortical atrophy with CSF neurofilament light chain improves discrimination."
+},
+{
+"pmid": "43077654",
+"year": 2026,
+"journal": "Neurology",
+"title": "Neuropathologic Correlates of Cognitive Decline in Community-Dwelling Elders Who Die as Centenarians.",
+"doi": "10.1212/wnl.0000000000218818",
+"mesh": [
+"Lewy Bodies",
+"Neurofibrillary Tangles",
+"Cerebrovascular Disorders",
+"Alzheimer Disease",
+"Hippocampal Sclerosis"
+],
+"abstract": "Brain pathologies are common in the elderly; their contribution to Alzheimer dementia risk and cognitive decline in centenarians remains unclear. We examined Alzheimer disease neuropathologic changes, LATE-NC and other pathologies in a community cohort."
+},
+{
+"pmid": "43077653",
+"year": 2026,
+"journal": "Neurology",
+"title": "Stage-Dependent Associations of Amyloid Pathology and White Matter Hyperintensities With Cognitive Decline Across the Clinical Continuum.",
+"doi": "10.1212/wnl.0000000000218823",
+"mesh": [
+"Alzheimer Disease",
+"tau Proteins",
+"Positron-Emission Tomography",
+"White Matter",
+"Biomarkers",
+"Cognitive Dysfunction"
+],
+"abstract": "Alzheimer disease and cerebral small vessel disease frequently coexist, and their hallmarks, amyloid pathology and white matter hyperintensities, are each associated with cognitive decline. We investigated their joint associations across the clinical continuum."
+},
+{
+"pmid": "43077504",
+"year": 2026,
+"journal": "PNAS",
+"title": "Glycosaminoglycans in the structures of Aβ42 amyloid fibrils purified from mouse brains.",
+"doi": "10.1073/pnas.2631665123",
+"mesh": [
+"Amyloid",
+"Glycosaminoglycans",
+"Hyaluronic Acid",
+"Cryoelectron Microscopy",
+"Amyloid beta-Peptides"
+],
+"abstract": "Cryogenic electron microscopy has revealed ordered cores of amyloid fibrils assembled in vitro and isolated from diseased tissue. Many ex vivo amyloid structures contain low-resolution density adjacent to the protein core, often attributed to nonproteinaceous ligands; we characterize this density in Aβ fibrils from mouse brains."
+},
+{
+"pmid": "36449413",
+"year": 2023,
+"journal": "New England Journal of Medicine",
+"title": "Lecanemab in Early Alzheimer's Disease.",
+"doi": "10.1056/nejmoa2212948",
+"mesh": [
+"Alzheimer Disease",
+"Amyloid beta-Peptides",
+"Antibodies, Monoclonal, Humanized",
+"Cognition"
+],
+"abstract": "The accumulation of aggregated amyloid-beta may initiate pathologic processes in Alzheimer's disease. Lecanemab, a humanized IgG1 monoclonal antibody binding Aβ soluble protofibrils, was tested in an 18-month, multicenter, double-blind, phase 3 trial in early Alzheimer's disease."
+},
+{
+"pmid": "37459141",
+"year": 2023,
+"journal": "JAMA",
+"title": "Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial.",
+"doi": "10.1001/jama.2023.13239",
+"mesh": [
+"Alzheimer Disease",
+"Antibodies, Monoclonal",
+"Treatment Outcome",
+"Cognitive Dysfunction"
+],
+"abstract": "There are limited efficacious treatments for Alzheimer disease. This phase 3 trial enrolled 1736 participants with early symptomatic Alzheimer disease and amyloid pathology to assess efficacy and adverse events of donanemab, an antibody designed to clear brain amyloid plaque."
+},
+{
+"pmid": "38252443",
+"year": 2024,
+"journal": "JAMA Neurology",
+"title": "Diagnostic Accuracy of a Plasma Phosphorylated Tau 217 Immunoassay for Alzheimer Disease Pathology.",
+"doi": "10.1001/jamaneurol.2023.5319",
+"mesh": [],
+"abstract": "Phosphorylated tau (p-tau) is a specific blood biomarker for Alzheimer disease pathology, with p-tau217 considered to have the most utility. We determined the diagnostic accuracy of a commercially available plasma p-tau217 immunoassay for detecting AD pathology."
+},
+{
+"pmid": "33318676",
+"year": 2021,
+"journal": "Nature Reviews Neurology",
+"title": "Neuroinflammation and microglial activation in Alzheimer disease: where do we go from here?",
+"doi": "10.1038/s41582-020-00435-y",
+"mesh": [
+"Microglia",
+"Alzheimer Disease",
+"Macrophage Activation",
+"Neuroinflammatory Diseases"
+],
+"abstract": "Alzheimer disease is the most common form of neurodegenerative disease. According to the amyloid cascade hypothesis, amyloid-β deposition is the initiating event, although evidence is accumulating that this hypothesis is insufficient to explain many aspects of pathogenesis; inflammatory markers are increased in patients."
+},
+{
+"pmid": "35379992",
+"year": 2022,
+"journal": "Nature Genetics",
+"title": "New insights into the genetic etiology of Alzheimer's disease and related dementias.",
+"doi": "10.1038/s41588-022-01024-z",
+"mesh": [],
+"abstract": "Genome-wide association analyses in Alzheimer's disease have identified common variants implicating amyloid processing, tau binding, immunity and lipid metabolism. We report new risk loci and functional insights into the genetic architecture of Alzheimer's disease and related dementias."
+},
+{
+"pmid": "37350911",
+"year": 2023,
+"journal": "AMIA Joint Summits on Translational Science",
+"title": "Mild Cognitive Impairment: Data-Driven Prediction, Risk Factors, and Workup.",
+"doi": "10.1145/2939672.2939785",
+"mesh": [],
+"abstract": "Over 78 million people will suffer from dementia by 2030, emphasizing the need for early identification of patients with mild cognitive impairment at risk. We leverage real-world electronic health records in the OMOP data model to develop machine learning models that predict MCI up to a year in advance."
+},
+{
+"pmid": "42964667",
+"year": 2026,
+"journal": "NeuroImage: Reports",
+"title": "Alterations in default mode network functional connectivity in semantic dementia.",
+"doi": "10.1016/j.ynirp.2026.100421",
+"mesh": [],
+"abstract": "Progressive deterioration of semantic memory is a defining characteristic of the semantic variant of primary progressive aphasia or semantic dementia. Semantic deficits are classically attributed to anterior temporal lobe atrophy; recent neuroimaging associates semantic dementia with disrupted intrinsic connectivity networks."
+},
+{
+"pmid": "43050643",
+"year": 2026,
+"journal": "Neurology",
+"title": "Pearls & Oy-sters: Reversible Rapidly Progressive Dementia Associated With ASIA Syndrome Secondary to Silicone Implants.",
+"doi": "10.1212/wnl.0000000000218828",
+"mesh": [
+"Dementia",
+"Disease Progression",
+"Breast Implants"
+],
+"abstract": "A 33-year-old woman with bilateral silicone breast implants presented with a 2-month history of intermittent myoclonic jerks, polyarthralgia, and cognitive and functional decline, consistent with an autoimmune/inflammatory syndrome induced by adjuvants."
+},
+{
+"pmid": "32044947",
+"year": 2020,
+"journal": "JAMA",
+"title": "Diagnosis and Treatment of Parkinson Disease: A Review.",
+"doi": "10.1001/jama.2019.22360",
+"mesh": [
+"Parkinson Disease",
+"Disease Progression",
+"Levodopa",
+"Dopamine Agonists",
+"Antiparkinson Agents"
+],
+"abstract": "Parkinson disease is the most common form of parkinsonism, a group of neurological disorders with Parkinson disease-like movement problems such as rigidity, slowness, and tremor. More than 6 million individuals worldwide have Parkinson disease; diagnosis is based on history and examination."
+},
+{
+"pmid": "35246670",
+"year": 2022,
+"journal": "Nature Reviews Immunology",
+"title": "Inflammation and immune dysfunction in Parkinson disease.",
+"doi": "10.1038/s41577-022-00684-6",
+"mesh": [
+"Parkinson Disease",
+"Neurodegenerative Diseases",
+"Inflammation",
+"Gastrointestinal Microbiome"
+],
+"abstract": "Parkinson disease is a progressive neurodegenerative disease that affects peripheral organs as well as the central nervous system and involves a fundamental role of neuroinflammation in its pathophysiology."
+},
+{
+"pmid": "34210995",
+"year": 2021,
+"journal": "Nature Reviews Disease Primers",
+"title": "Parkinson disease-associated cognitive impairment.",
+"doi": "10.1038/s41572-021-00280-3",
+"mesh": [
+"Parkinson Disease",
+"Biomarkers",
+"Cognitive Dysfunction"
+],
+"abstract": "Parkinson disease is the second most common neurodegenerative disorder, affecting over 1% of the population aged 65 and older. In addition to the defining motor symptoms, cognitive impairment is common and can occur early in the disease course."
+},
+{
+"pmid": "34919646",
+"year": 2022,
+"journal": "Brain",
+"title": "Single-cell sequencing of human midbrain reveals glial activation and a Parkinson-specific neuronal state.",
+"doi": "10.1093/brain/awab446",
+"mesh": [
+"Mesencephalon",
+"Substantia Nigra",
+"Microglia",
+"Parkinson Disease",
+"Dopaminergic Neurons"
+],
+"abstract": "Idiopathic Parkinson's disease is characterized by progressive loss of dopaminergic neurons. Using single-cell sequencing of human midbrain, we identify glial activation states and a Parkinson-specific neuronal signature in the substantia nigra."
+},
+{
+"pmid": "32581380",
+"year": 2020,
+"journal": "Nature",
+"title": "Reversing a model of Parkinson's disease with in situ converted nigral neurons.",
+"doi": "10.1038/s41586-020-2388-4",
+"mesh": [
+"Substantia Nigra",
+"Neostriatum",
+"Astrocytes",
+"Dopaminergic Neurons"
+],
+"abstract": "Parkinson's disease is characterized by loss of dopamine neurons in the substantia nigra. We show that astrocytes can be converted in situ into functional nigral dopaminergic neurons, reversing motor deficits in a mouse model of Parkinson's disease."
+},
+{
+"pmid": "31980808",
+"year": 2020,
+"journal": "Nature Reviews Neurology",
+"title": "LRRK2 in Parkinson disease: challenges of clinical trials.",
+"doi": "10.1038/s41582-019-0301-2",
+"mesh": [
+"Parkinson Disease",
+"Antiparkinson Agents",
+"Leucine-Rich Repeat Serine-Threonine Protein Kinase-2"
+],
+"abstract": "One of the most common monogenic forms of Parkinson disease is caused by mutations in LRRK2. LRRK2 mutations, particularly Gly2019Ser, are observed in autosomal dominant and apparent sporadic Parkinson disease; trials targeting LRRK2 face design challenges."
+},
+{
+"pmid": "32332985",
+"year": 2020,
+"journal": "Nature Reviews Neurology",
+"title": "Parkinson disease and the immune system - associations, mechanisms and therapeutics.",
+"doi": "10.1038/s41582-020-0344-4",
+"mesh": [
+"Brain",
+"Immune System",
+"Parkinson Disease",
+"Immunotherapy",
+"Autoimmunity"
+],
+"abstract": "Multiple lines of evidence indicate that immune system dysfunction has a role in Parkinson disease, including clinical and genetic associations between autoimmune disease and Parkinson disease, impaired cellular and humoral immune responses, and imaging evidence of inflammatory cell activation."
+},
+{
+"pmid": "33879872",
+"year": 2021,
+"journal": "Nature Reviews Neurology",
+"title": "Prodromal Parkinson disease subtypes - key to understanding heterogeneity.",
+"doi": "10.1038/s41582-021-00486-9",
+"mesh": [
+"Parkinson Disease",
+"REM Sleep Behavior Disorder",
+"Neuroimaging",
+"Prodromal Symptoms",
+"Biomarkers"
+],
+"abstract": "In Parkinson disease, pathological processes begin long before cardinal motor symptoms develop. In this prodromal phase, risk and prodromal markers can identify individuals likely to develop Parkinson disease, as in the updated International Parkinson and Movement Disorder Society criteria."
+},
+{
+"pmid": "35750883",
+"year": 2022,
+"journal": "Nature Reviews Neurology",
+"title": "The microbiome-gut-brain axis in Parkinson disease - from basic research to the clinic.",
+"doi": "10.1038/s41582-022-00681-2",
+"mesh": [
+"Enteric Nervous System",
+"Gastrointestinal Microbiome",
+"Brain-Gut Axis"
+],
+"abstract": "Evidence for a bidirectional link between brain and gut has led to a paradigm shift in neurology, especially in Parkinson disease, in which gastrointestinal dysfunction is a prominent feature."
+},
+{
+"pmid": "33244188",
+"year": 2021,
+"journal": "Nature Reviews Neurology",
+"title": "Technology of deep brain stimulation: current status and future directions.",
+"doi": "10.1038/s41582-020-00426-z",
+"mesh": [
+"Parkinson Disease",
+"Dystonic Disorders",
+"Essential Tremor",
+"Deep Brain Stimulation",
+"Implantable Neurostimulators"
+],
+"abstract": "Deep brain stimulation is a neurosurgical procedure that allows targeted circuit-based neuromodulation. It is a standard of care in Parkinson disease, essential tremor and dystonia, and is under investigation for other conditions linked to pathological circuitry."
+},
+{
+"pmid": "42871735",
+"year": 2026,
+"journal": "Radiology Case Reports",
+"title": "Cerebellar Ataxia, Neuropathy, and Vestibular Areflexia Syndrome (CANVAS): A case report of RFC1-associated disease.",
+"doi": "10.1016/j.radcr.2026.09.016",
+"mesh": [],
+"abstract": "Cerebellar ataxia, neuropathy, and vestibular areflexia syndrome (CANVAS) is a late-onset neurodegenerative disorder associated with biallelic RFC1 repeat expansions. We report a 55-year-old woman with progressive imbalance and sensory neuronopathy."
+},
+{
+"pmid": "35025605",
+"year": 2022,
+"journal": "Science",
+"title": "Longitudinal analysis reveals high prevalence of Epstein-Barr virus associated with multiple sclerosis.",
+"doi": "10.1126/science.abj8222",
+"mesh": [
+"Herpesvirus 4, Human",
+"Epstein-Barr Virus Infections",
+"Multiple Sclerosis",
+"Neurofilament Proteins"
+],
+"abstract": "Multiple sclerosis is a chronic inflammatory demyelinating disease of the central nervous system of unknown etiology. We tested the hypothesis that MS is caused by Epstein-Barr virus in a cohort of more than 10 million young adults on active duty in the US military, 955 of whom were diagnosed with MS during their service."
+},
+{
+"pmid": "35073561",
+"year": 2022,
+"journal": "Nature",
+"title": "Clonally expanded B cells in multiple sclerosis bind EBV EBNA1 and GlialCAM.",
+"doi": "10.1038/s41586-022-04432-7",
+"mesh": [
+"B-Lymphocytes",
+"Herpesvirus 4, Human",
+"Multiple Sclerosis",
+"Cell Adhesion Molecules, Neuron-Glia"
+],
+"abstract": "Multiple sclerosis is a heterogeneous autoimmune disease in which autoreactive lymphocytes attack the myelin sheath. B lymphocytes in the cerebrospinal fluid secrete oligoclonal immunoglobulins; we show clonally expanded B cells binding EBV EBNA1 and GlialCAM."
+},
+{
+"pmid": "35182510",
+"year": 2022,
+"journal": "The Lancet Neurology",
+"title": "Serum neurofilament light chain for individual prognostication of disease activity in people with multiple sclerosis: a retrospective modelling and validation study.",
+"doi": "10.1016/s1474-4422(22)00009-6",
+"mesh": [
+"Intermediate Filaments",
+"Multiple Sclerosis",
+"Disease Progression",
+"Neurofilament Proteins",
+"Biomarkers"
+],
+"abstract": "Serum neurofilament light chain is a biomarker of neuronal damage used to monitor disease activity and treatment response and to prognosticate disease course in people with multiple sclerosis. Reference values correcting for physiological variation are needed."
+},
+{
+"pmid": "36410373",
+"year": 2023,
+"journal": "The Lancet Neurology",
+"title": "Multiple sclerosis progression: time for a new mechanism-driven framework.",
+"doi": "10.1016/s1474-4422(22)00289-7",
+"mesh": [
+"Multiple Sclerosis",
+"Disease Progression",
+"Inflammation",
+"Aging"
+],
+"abstract": "Traditionally, multiple sclerosis has been categorised by clinical descriptors - relapsing-remitting, secondary progressive and primary progressive. Accumulating evidence suggests the clinical course is better considered as a continuum driven by compartmentalized inflammation and neurodegeneration."
+},
+{
+"pmid": "35104840",
+"year": 2022,
+"journal": "Brain",
+"title": "How patients with multiple sclerosis acquire disability.",
+"doi": "10.1093/brain/awac016",
+"mesh": [
+"Multiple Sclerosis",
+"Disease Progression",
+"Recurrence",
+"Persons with Disabilities"
+],
+"abstract": "Patients with multiple sclerosis acquire disability either through relapse-associated worsening or progression independent of relapse activity. This study addresses the relative contribution of relapses to disability worsening and how early progression begins."
+},
+{
+"pmid": "40975101",
+"year": 2025,
+"journal": "The Lancet Neurology",
+"title": "Diagnosis of multiple sclerosis: 2024 revisions of the McDonald criteria.",
+"doi": "10.1016/s1474-4422(25)00270-4",
+"mesh": [
+"Multiple Sclerosis",
+"Magnetic Resonance Imaging"
+],
+"abstract": "Advances in understanding multiple sclerosis and biomarkers prompted a substantial revision of the 2017 McDonald diagnostic criteria. The 2024 criteria provide a unified approach for diagnosing multiple sclerosis in relapsing or progressive courses."
+},
+{
+"pmid": "37949093",
+"year": 2023,
+"journal": "The Lancet",
+"title": "Multiple sclerosis.",
+"doi": "10.1016/s0140-6736(23)01473-3",
+"mesh": [],
+"abstract": "Multiple sclerosis is a chronic immune-mediated demyelinating disease of the central nervous system and a leading cause of nontraumatic disability in young adults. This seminar reviews pathogenesis, diagnosis, disease-modifying therapy and symptomatic management."
+},
+{
+"pmid": "43051188",
+"year": 2026,
+"journal": "The Lancet Neurology",
+"title": "Application of the 2024 McDonald multiple sclerosis criteria in the international Acute Optic Neuritis Network (ACON): a cross-sectional cohort study.",
+"doi": "10.1016/s1474-4422(26)00352-2",
+"mesh": [
+"Multiple Sclerosis",
+"Neuromyelitis Optica",
+"Optic Neuritis",
+"Magnetic Resonance Imaging"
+],
+"abstract": "The 2024 McDonald criteria incorporate optic nerve lesions as a fifth topography for dissemination in space. We evaluated their performance in patients with acute optic neuritis across an international network."
+},
+{
+"pmid": "42852636",
+"year": 2026,
+"journal": "International Journal of Molecular Medicine",
+"title": "Mechanisms of neuroimmune crosstalk in vestibular disorders: Linking inflammation with neural circuit dysfunction (Review).",
+"doi": "10.3892/ijmm.2026.6009",
+"mesh": [
+"Vestibular Diseases",
+"Inflammation",
+"Cytokines",
+"Neuroimmunomodulation",
+"Vestibular Migraine"
+],
+"abstract": "Vestibular disorders such as vestibular migraine and Menière's disease involve complex interactions between inflammation and neural circuit dysfunction. Emerging evidence highlights neuroimmune crosstalk as a unifying pathophysiologic mechanism."
+},
+{
+"pmid": "36809318",
+"year": 2023,
+"journal": "JAMA",
+"title": "Glioblastoma and Other Primary Brain Malignancies in Adults: A Review.",
+"doi": "10.1001/jama.2023.0023",
+"mesh": [
+"Brain",
+"Lymphoma",
+"Glioma",
+"Glioblastoma",
+"Brain Neoplasms"
+],
+"abstract": "Malignant primary brain tumors cause more than 15 000 deaths per year in the United States, with an annual incidence of approximately 7 per 100 000 individuals. Five-year survival is approximately 36%; this review summarizes current diagnosis and management."
+},
+{
+"pmid": "33662628",
+"year": 2021,
+"journal": "Genomics, Proteomics & Bioinformatics",
+"title": "Chinese Glioma Genome Atlas (CGGA): A Comprehensive Resource with Functional Genomic Data from Chinese Glioma Patients.",
+"doi": "10.1016/j.gpb.2020.10.005",
+"mesh": [
+"Glioma",
+"Brain Neoplasms",
+"Genomics"
+],
+"abstract": "Gliomas are the most common and malignant intracranial tumors in adults. Recent studies have revealed the significance of functional genomics for glioma pathophysiological studies and treatments; we present the Chinese Glioma Genome Atlas resource with functional genomic data."
+},
+{
+"pmid": "33782623",
+"year": 2021,
+"journal": "Nature Neuroscience",
+"title": "Single-cell profiling of myeloid cells in glioblastoma across species and disease stage reveals macrophage competition and specialization.",
+"doi": "10.1038/s41593-020-00789-y",
+"mesh": [
+"Glioblastoma",
+"Brain Neoplasms",
+"Single-Cell Analysis",
+"Tumor-Associated Macrophages"
+],
+"abstract": "Glioblastomas are aggressive primary brain cancers that recur as therapy-resistant tumors. Myeloid cells control glioblastoma malignancy; using single-cell RNA sequencing and CITE-seq we map myeloid dynamics across species and disease stage."
+},
+{
+"pmid": "34302977",
+"year": 2021,
+"journal": "Pharmacological Research",
+"title": "Glioblastoma multiforme (GBM): An overview of current therapies and mechanisms of resistance.",
+"doi": "10.1016/j.phrs.2021.105780",
+"mesh": [
+"Glioblastoma",
+"Brain Neoplasms",
+"Antineoplastic Agents",
+"Drug Resistance, Neoplasm"
+],
+"abstract": "Glioblastoma multiforme is a WHO grade IV glioma and the most common malignant primary brain tumor with a 5-year survival of 7.2%. Its infiltrative nature, genetic heterogeneity and protection by the blood-brain barrier pose major therapeutic challenges."
+},
+{
+"pmid": "37272516",
+"year": 2023,
+"journal": "New England Journal of Medicine",
+"title": "Vorasidenib in IDH1- or IDH2-Mutant Low-Grade Glioma.",
+"doi": "10.1056/nejmoa2304194",
+"mesh": [
+"Glioma",
+"Isocitrate Dehydrogenase",
+"Antineoplastic Agents"
+],
+"abstract": "Vorasidenib, a dual inhibitor of mutant IDH1 and IDH2, crosses the blood-brain barrier. In this phase 3 trial in patients with residual or recurrent grade 2 IDH-mutant glioma, vorasidenib improved progression-free survival compared with placebo."
+},
+{
+"pmid": "43047455",
+"year": 2026,
+"journal": "Neuro-Oncology Practice",
+"title": "Machine learning models for predicting pseudoprogression in glioblastoma: A systematic review and diagnostic meta-analysis.",
+"doi": "10.1093/nop/npag055",
+"mesh": [],
+"abstract": "Artificial intelligence and machine learning are increasingly used in neuroradiology. Glioblastoma poses significant diagnostic challenges in differentiating true tumor progression from pseudoprogression after chemoradiotherapy; we systematically review prediction models."
+},
+{
+"pmid": "37316210",
+"year": 2023,
+"journal": "British Journal of Sports Medicine",
+"title": "Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport-Amsterdam, October 2022.",
+"doi": "10.1136/bjsports-2023-106898",
+"mesh": [
+"Brain Concussion",
+"Sports",
+"Athletes"
+],
+"abstract": "This 6th consensus statement summarizes the processes and outcomes of the International Conference on Concussion in Sport held in Amsterdam, covering definition, assessment, return-to-sport strategy and prevention of sport-related concussion."
+},
+{
+"pmid": "26537996",
+"year": 2021,
+"journal": "Journal of Neurotrauma",
+"title": "Epidemiology of Traumatic Brain Injury in Europe: A Living Systematic Review.",
+"doi": "10.1089/neu.2015.4126",
+"mesh": [
+"Incidence",
+"Europe",
+"Brain Injuries, Traumatic"
+],
+"abstract": "This systematic review provides an up-to-date summary of traumatic brain injury epidemiology in Europe, describing incidence, mortality, age and sex distribution, severity, mechanism of injury and time trends."
+},
+{
+"pmid": "37211140",
+"year": 2023,
+"journal": "Archives of Physical Medicine and Rehabilitation",
+"title": "The American Congress of Rehabilitation Medicine Diagnostic Criteria for Mild Traumatic Brain Injury.",
+"doi": "10.1016/j.apmr.2023.03.036",
+"mesh": [
+"Brain Injuries",
+"Brain Concussion",
+"Consensus",
+"Delphi Technique"
+],
+"abstract": "To develop new diagnostic criteria for mild traumatic brain injury appropriate across the lifespan and in sports, civilian trauma and military settings, rapid evidence reviews on 12 clinical questions informed a Delphi consensus process."
+},
+{
+"pmid": "33452227",
+"year": 2021,
+"journal": "The Journal of Neuroscience",
+"title": "Traumatic Brain Injury Causes Chronic Cortical Inflammation and Neuronal Dysfunction Mediated by Microglia.",
+"doi": "10.1523/jneurosci.2469-20.2020",
+"mesh": [
+"Cerebral Cortex",
+"Microglia",
+"Neurons",
+"Encephalitis",
+"Brain Injuries, Traumatic"
+],
+"abstract": "Traumatic brain injury can lead to neuropsychiatric problems and neurodegenerative pathologies that develop and persist years after injury. We show that chronic cortical inflammation and neuronal dysfunction after TBI are mediated by microglia."
+},
+{
+"pmid": "34364650",
+"year": 2022,
+"journal": "Biological Psychiatry",
+"title": "Traumatic Brain Injury and Risk of Neurodegenerative Disorder.",
+"doi": "10.1016/j.biopsych.2021.05.025",
+"mesh": [
+"Brain",
+"Parkinson Disease",
+"Alzheimer Disease",
+"Neurodegenerative Diseases",
+"Brain Injuries, Traumatic"
+],
+"abstract": "Traumatic brain injury, particularly of greater severity, has been identified as a risk factor for all-cause dementia and Parkinson's disease, with risk for specific dementia subtypes being more variable."
+},
+{
+"pmid": "33402181",
+"year": 2021,
+"journal": "Journal of Neuroinflammation",
+"title": "Mer regulates microglial/macrophage M1/M2 polarization and alleviates neuroinflammation following traumatic brain injury.",
+"doi": "10.1186/s12974-020-02041-7",
+"mesh": [
+"Microglia",
+"Macrophages",
+"Inflammation Mediators",
+"Cell Polarity",
+"Brain Injuries, Traumatic"
+],
+"abstract": "Traumatic brain injury is a leading cause of death and disability worldwide. Microglial/macrophage activation and neuroinflammation are key cellular events following TBI; we show Mer regulates M1/M2 polarization and alleviates neuroinflammation."
+},
+{
+"pmid": "34893317",
+"year": 2022,
+"journal": "Biological Psychiatry",
+"title": "Mental Health Consequences of Traumatic Brain Injury.",
+"doi": "10.1016/j.biopsych.2021.09.024",
+"mesh": [
+"Brain Concussion",
+"Mental Health",
+"Stress Disorders, Post-Traumatic",
+"Major Depressive Disorder"
+],
+"abstract": "Traumatic brain injury is associated with a host of psychiatric and neurobehavioral problems. As mortality rates have declined for severe TBI, attention has turned to the cognitive, affective and behavioral sequelae of injuries."
+},
+{
+"pmid": "34228047",
+"year": 2021,
+"journal": "JAMA Neurology",
+"title": "Functional Outcomes Over the First Year After Moderate to Severe Traumatic Brain Injury in the Prospective, Longitudinal TRACK-TBI Study.",
+"doi": "10.1001/jamaneurol.2021.2043",
+"mesh": [
+"Brain Injuries, Traumatic",
+"Functional Status",
+"Longitudinal Studies"
+],
+"abstract": "This prospective longitudinal study characterizes functional outcomes over the first year after moderate to severe traumatic brain injury using the Glasgow Outcome Scale-Extended in the TRACK-TBI cohort."
+},
+{
+"pmid": "34160823",
+"year": 2021,
+"journal": "Headache",
+"title": "The American Headache Society Consensus Statement: Update on integrating new migraine treatments into clinical practice.",
+"doi": "10.1111/head.14153",
+"mesh": [
+"Calcitonin Gene-Related Peptide",
+"Migraine Disorders",
+"Behavior Therapy"
+],
+"abstract": "To incorporate recent research findings, expert consensus and patient perspectives into updated guidance on the use of new acute and preventive treatments for migraine in adults, including CGRP-targeted therapies."
+},
+{
+"pmid": "33773613",
+"year": 2021,
+"journal": "The Lancet",
+"title": "Migraine: epidemiology and systems of care.",
+"doi": "10.1016/s0140-6736(20)32160-7",
+"mesh": [
+"Prevalence",
+"Health Policy",
+"Migraine Disorders"
+],
+"abstract": "Migraine is a neurovascular disorder that affects over 1 billion people worldwide. Its widespread prevalence and associated disability have substantial effects on individuals, families, employers and health systems."
+},
+{
+"pmid": "34145431",
+"year": 2021,
+"journal": "Nature Reviews Neurology",
+"title": "Diagnosis and management of migraine in ten steps.",
+"doi": "10.1038/s41582-021-00509-5",
+"mesh": [
+"Migraine Disorders",
+"Practice Guidelines as Topic",
+"Clinical Decision-Making"
+],
+"abstract": "Migraine is a disabling primary headache disorder that directly affects more than one billion people worldwide. Despite its prevalence, migraine remains under-diagnosed and under-treated; a European panel proposes ten steps for diagnosis and management."
+},
+{
+"pmid": "35027572",
+"year": 2022,
+"journal": "Nature Reviews Disease Primers",
+"title": "Migraine.",
+"doi": "10.1038/s41572-021-00328-4",
+"mesh": [
+"Tryptamines",
+"Analgesics",
+"Antibodies, Monoclonal",
+"Migraine Disorders",
+"Calcitonin Gene-Related Peptide Receptor Antagonists"
+],
+"abstract": "Migraine is a common chronic disorder characterized by recurrent disabling attacks of headache with accompanying symptoms including aura. The aetiology is multifactorial with rare monogenic variants; depression, epilepsy and stroke are comorbidities."
+},
+{
+"pmid": "35115687",
+"year": 2022,
+"journal": "Nature Genetics",
+"title": "Genome-wide analysis of 102,084 migraine cases identifies 123 risk loci and subtype-specific risk alleles.",
+"doi": "10.1038/s41588-021-00990-0",
+"mesh": [
+"Genetic Predisposition to Disease",
+"Polymorphism, Single Nucleotide",
+"Quantitative Trait Loci"
+],
+"abstract": "Migraine affects over a billion individuals worldwide but its genetic underpinning remains largely unknown. We performed a genome-wide association study of 102,084 migraine cases and 771,257 controls and identified 123 loci, of which 86 were previously unknown."
+},
+{
+"pmid": "36693999",
+"year": 2023,
+"journal": "Nature Reviews Neurology",
+"title": "Global epidemiology of migraine and its implications for public health and health policy.",
+"doi": "10.1038/s41582-022-00763-1",
+"mesh": [
+"Prevalence",
+"Public Health",
+"Health Policy",
+"Migraine Disorders",
+"Global Health"
+],
+"abstract": "Migraine is one of more than 200 headache disorders but stands out as a major cause of population ill health. In migraine epidemiology the key variable is prevalence, but from a public health perspective prevalence is uninformative without burden estimates."
+},
+{
+"pmid": "35690723",
+"year": 2022,
+"journal": "The Journal of Headache and Pain",
+"title": "European Headache Federation guideline on the use of monoclonal antibodies targeting the calcitonin gene related peptide pathway for migraine prevention - 2022 update.",
+"doi": "10.1186/s10194-022-01431-x",
+"mesh": [
+"Calcitonin Gene-Related Peptide",
+"Antibodies, Monoclonal",
+"Migraine Disorders"
+],
+"abstract": "A previous European Headache Federation guideline addressed monoclonal antibodies targeting the CGRP pathway to prevent migraine. Since then randomized controlled trials and real-world evidence have expanded; this update revises recommendations."
+},
+{
+"pmid": "36454715",
+"year": 2023,
+"journal": "Physiological Reviews",
+"title": "CGRP physiology, pharmacology, and therapeutic targets: migraine and beyond.",
+"doi": "10.1152/physrev.00059.2021",
+"mesh": [
+"Calcitonin Gene-Related Peptide",
+"Receptors, Calcitonin Gene-Related Peptide",
+"Migraine Disorders"
+],
+"abstract": "Calcitonin gene-related peptide is a neuropeptide with diverse physiological functions. Its two isoforms are widely expressed in sensory neurons and other cell types; CGRP acts as a potent vasodilator and pain-signalling mediator relevant to migraine."
+},
+{
+"pmid": "34759373",
+"year": 2022,
+"journal": "Nature Reviews Neurology",
+"title": "Circadian rhythms in neurodegenerative disorders.",
+"doi": "10.1038/s41582-021-00577-7",
+"mesh": [
+"Neurodegenerative Diseases",
+"Circadian Rhythm",
+"Circadian Clocks"
+],
+"abstract": "Endogenous biological clocks, orchestrated by the suprachiasmatic nucleus, time circadian rhythms that synchronize physiological and behavioural functions. Disruption of circadian homeostasis is increasingly recognized in neurodegenerative disorders."
+},
+{
+"pmid": "36115370",
+"year": 2022,
+"journal": "The Lancet",
+"title": "Circadian rhythms and disorders of the timing of sleep.",
+"doi": "10.1016/s0140-6736(22)00877-7",
+"mesh": [
+"Sleep Disorders, Circadian Rhythm",
+"Melatonin",
+"Sleep",
+"Circadian Rhythm"
+],
+"abstract": "The daily alternation between sleep and wakefulness is a manifestation of intrinsic 24 h rhythmicity. Circadian rhythms are generated by networks of molecular oscillators in the brain and peripheral tissues; misalignment causes circadian rhythm sleep-wake disorders."
+},
+{
+"pmid": "34596053",
+"year": 2021,
+"journal": "Journal of Clinical Investigation",
+"title": "Circadian disruption and human health.",
+"doi": "10.1172/jci148286",
+"mesh": [
+"Neurodegenerative Diseases",
+"Cardiovascular Diseases",
+"Mental Disorders",
+"Circadian Rhythm"
+],
+"abstract": "Circadian disruption is pervasive and can occur at multiple organizational levels, contributing to poor health outcomes. Evidence points to a bidirectional relationship in which circadian disruption increases disease severity and disease disrupts circadian rhythms."
+},
+{
+"pmid": "34684482",
+"year": 2021,
+"journal": "Nutrients",
+"title": "Circadian Rhythm Dysregulation and Restoration: The Role of Melatonin.",
+"doi": "10.3390/nu13103480",
+"mesh": [
+"Melatonin",
+"Circadian Rhythm",
+"Light"
+],
+"abstract": "Sleep is an essential component of human health but is tightly regulated, and when disrupted can cause or worsen certain ailments. Melatonin assists in governing sleep and circadian rhythms; we review dysregulation and restoration strategies."
+},
+{
+"pmid": "33574181",
+"year": 2021,
+"journal": "Science",
+"title": "Communicating clocks shape circadian homeostasis.",
+"doi": "10.1126/science.abd0951",
+"mesh": [
+"Astrocytes",
+"Circadian Rhythm",
+"Suprachiasmatic Nucleus Neurons",
+"Homeostasis"
+],
+"abstract": "Circadian clocks temporally coordinate physiology and align it with geophysical time. In complex organisms clock function originates from the molecular oscillator within each cell and builds upward into an organism-wide system in which astrocytes participate."
+},
+{
+"pmid": "42950531",
+"year": 2026,
+"journal": "International Journal of Pediatric Otorhinolaryngology",
+"title": "Subclinical audiovestibular abnormalities in children with migraine without vestibular symptoms: A prospective case-control study.",
+"doi": "10.1016/j.ijporl.2026.113070",
+"mesh": [
+"Vestibular Diseases",
+"Vestibular Function Tests",
+"Otoacoustic Emissions, Spontaneous"
+],
+"abstract": "Migraine has been associated with subclinical vestibular and auditory dysfunction in adults, but comprehensive assessment across multiple audiovestibular domains in children with migraine lacking overt vestibular symptoms remains limited."
+},
+{
+"pmid": "42906226",
+"year": 2026,
+"journal": "International Journal of Pediatric Otorhinolaryngology",
+"title": "Pharmacological management of vestibular migraine of childhood in a pediatric vestibular program.",
+"doi": "10.1016/j.ijporl.2026.113046",
+"mesh": [
+"Vertigo",
+"Cyproheptadine",
+"Amitriptyline",
+"Treatment Outcome"
+],
+"abstract": "To compare the efficacy and tolerability of medications used to treat pediatric vestibular migraine in a retrospective cohort from a quaternary pediatric vestibular program."
+},
+{
+"pmid": "42859897",
+"year": 2026,
+"journal": "Brain Injury",
+"title": "Virtual reality and VR-like technologies for the assessment and rehabilitation of concussion-related vestibular and oculomotor dysfunction: a systematic review.",
+"doi": "10.1080/02699052.2026.2744773",
+"mesh": [
+"Vestibular Diseases",
+"Brain Concussion",
+"Ocular Motility Disorders",
+"Virtual Reality"
+],
+"abstract": "Vestibular and oculomotor dysfunction after concussion may cause persistent dizziness, imbalance and visual motion sensitivity. Virtual reality technologies are used for assessment and rehabilitation; we systematically review the evidence."
+},
+{
+"pmid": "35238171",
+"year": 2022,
+"journal": "Autism Research",
+"title": "Global prevalence of autism: A systematic review update.",
+"doi": "10.1002/aur.2696",
+"mesh": [
+"Prevalence",
+"Autistic Disorder",
+"Autism Spectrum Disorder"
+],
+"abstract": "Prevalence estimates of autism are essential for informing public policy and research priorities. Using a systematic review, we synthesized worldwide prevalence estimates and examined factors accounting for variability."
+},
+{
+"pmid": "36952288",
+"year": 2023,
+"journal": "MMWR Surveillance Summaries",
+"title": "Prevalence and Characteristics of Autism Spectrum Disorder Among Children Aged 8 Years - Autism and Developmental Disabilities Monitoring Network, 11 Sites, United States, 2020.",
+"doi": "10.15585/mmwr.ss7202a1",
+"mesh": [
+"Prevalence",
+"Autistic Disorder",
+"Developmental Disabilities",
+"Intellectual Disability"
+],
+"abstract": "The Autism and Developmental Disabilities Monitoring Network provides estimates of autism spectrum disorder prevalence among children aged 8 years across 11 sites in the United States for surveillance year 2020."
+},
+{
+"pmid": "34270921",
+"year": 2021,
+"journal": "Neuron",
+"title": "Neurodevelopment of the association cortices: Patterns, mechanisms, and implications for psychopathology.",
+"doi": "10.1016/j.neuron.2021.06.016",
+"mesh": [
+"Cerebral Cortex",
+"Nerve Net",
+"Neuronal Plasticity",
+"Neuroimaging"
+],
+"abstract": "The human brain undergoes a prolonged period of cortical development spanning multiple decades. During childhood and adolescence cortical development progresses from lower-order primary cortices to higher-order association cortices, with implications for psychopathology."
+},
+{
+"pmid": "35982160",
+"year": 2022,
+"journal": "Nature Genetics",
+"title": "Rare coding variation provides insight into the genetic architecture and phenotypic context of autism.",
+"doi": "10.1038/s41588-022-01104-0",
+"mesh": [
+"Genetic Predisposition to Disease",
+"Autistic Disorder",
+"DNA Copy Number Variations"
+],
+"abstract": "Some individuals with autism spectrum disorder carry functional mutations rarely observed in the general population. We explored genes disrupted by protein-truncating and missense variants through joint analysis of large cohorts."
+},
+{
+"pmid": "36625807",
+"year": 2023,
+"journal": "JAMA",
+"title": "Autism Spectrum Disorder: A Review.",
+"doi": "10.1001/jama.2022.23661",
+"mesh": [
+"Attention Deficit Disorder with Hyperactivity",
+"Autism Spectrum Disorder"
+],
+"abstract": "Autism spectrum disorder, characterized by deficits in social communication and restricted, repetitive behaviors, is a neurodevelopmental disorder affecting approximately 2.3% of children aged 8 years in the United States. This review summarizes diagnosis and management."
+},
+{
+"pmid": "43031572",
+"year": 2026,
+"journal": "Neurology: Genetics",
+"title": "ELP1 Gene Variants in Familial Dysautonomia.",
+"doi": "10.1212/nxg.0000000000200463",
+"mesh": [],
+"abstract": "Familial dysautonomia, also known as hereditary sensory and autonomic neuropathy type III, is an autosomal recessive disease caused by variants in the ELP1 gene. We characterize the genotype-phenotype spectrum in a multinational cohort."
+},
+{
+"pmid": "42979419",
+"year": 2026,
+"journal": "Journal of Neurological Surgery Part B: Skull Base",
+"title": "Statistical and Image-Based Deep Learning Modeling to Predict Hearing Preservation in Vestibular Schwannoma Surgery.",
+"doi": "10.1055/a-2793-1232",
+"mesh": [],
+"abstract": "Researchers have attempted to predict hearing preservation for vestibular schwannoma patients, with preoperative hearing scores and tumor size identified as useful predictors. We compare statistical and deep learning models for prediction."
+},
+{
+"pmid": "42767622",
+"year": 2026,
+"journal": "Otology & Neurotology",
+"title": "Tumor Nerve of Origin and Hearing Preservation Outcomes for Patients With Small Vestibular Schwannomas Undergoing Middle Fossa Craniotomy.",
+"doi": "10.1097/mao.0000000000005072",
+"mesh": [
+"Vestibular Nerve",
+"Neuroma, Acoustic",
+"Craniotomy",
+"Hearing"
+],
+"abstract": "To evaluate hearing preservation outcomes based on tumor nerve of origin for patients with small sporadic vestibular schwannomas undergoing microsurgical resection using the middle cranial fossa approach."
+},
+{
+"pmid": "42757683",
+"year": 2026,
+"journal": "Otology & Neurotology",
+"title": "Comparative Outcomes of Exoscopic Versus Microscopic Retrosigmoid Vestibular Schwannoma Surgery.",
+"doi": "10.1097/mao.0000000000005073",
+"mesh": [
+"Neuroma, Acoustic",
+"Microsurgery",
+"Neurosurgical Procedures"
+],
+"abstract": "To compare clinical outcomes of vestibular schwannoma resection with the operating microscope versus an exoscope in a retrospective single-center cohort at a tertiary referral skull base center."
+},
+{
+"pmid": "43067849",
+"year": 2026,
+"journal": "Autism in Adulthood",
+"title": "Neurodiversity Movement Identification and Perceived Appropriateness of Terms Used to Describe Autism.",
+"doi": "10.1089/aut.2024.0297",
+"mesh": [],
+"abstract": "Autism terminology is highly controversial. The debate regarding person-first and identity-first language is well studied, but this study explores views on terms such as disorder, disability and difference, and how terminology views relate to identification with the neurodiversity movement."
+},
+{
+"pmid": "43057786",
+"year": 2026,
+"journal": "Trends in Neuroscience and Education",
+"title": "Neural dynamics of vocabulary acquisition: the role of anxiety and language proficiency.",
+"doi": "10.1016/j.tine.2026.100299",
+"mesh": [
+"Spectroscopy, Near-Infrared",
+"Language",
+"Anxiety",
+"Learning",
+"Vocabulary"
+],
+"abstract": "Vocabulary learning in real-world instructional settings requires coordinated engagement of language-selective and domain-general brain networks. We examine how functional connectivity within and between these systems supports learning under affective load using fNIRS."
+},
+{
+"pmid": "43057791",
+"year": 2026,
+"journal": "Trends in Neuroscience and Education",
+"title": "Traditional Vedic Sanskrit education and intrinsic brain organization: a cross-sectional resting-state fMRI study.",
+"doi": "10.1016/j.tine.2026.100301",
+"mesh": [
+"Magnetic Resonance Imaging",
+"Brain Mapping",
+"Memory"
+],
+"abstract": "Vedic Sanskrit recitation is an intensive oral tradition involving memorization, repeated retrieval, phonological precision and sustained attention. We examined whether long-term training is associated with memory performance and intrinsic brain organization using resting-state fMRI."
+},
+{
+"pmid": "43016833",
+"year": 2026,
+"journal": "Cognitive Neurodynamics",
+"title": "Differentiating language-specific from language-related network dynamics using dynamic functional connectivity analysis.",
+"doi": "10.1007/s11571-026-10579-0",
+"mesh": [],
+"abstract": "Language processing requires recruitment of regions critical for language and large-scale cognitive networks. Because language networks reconfigure connections depending on task demand, distinguishing language-specific from language-related networks is challenging."
+},
+{
+"pmid": "43004945",
+"year": 2026,
+"journal": "Journal of Psychopharmacology",
+"title": "The 5-HT2A receptor inverse agonist/antagonist volinanserin modulates motor outcomes and regulates lateral septum-prefrontal and lateral septum-hippocampal functional connectivity.",
+"doi": "10.1177/02698811261495549",
+"mesh": [
+"Hippocampus",
+"Prefrontal Cortex",
+"Receptor, Serotonin, 5-HT2A",
+"Schizophrenia"
+],
+"abstract": "Volinanserin is a 5-HT2A receptor inverse agonist/antagonist with potential therapeutic value for schizophrenia. We test its impact on circuit-level brain function and connectivity between lateral septum, prefrontal cortex and hippocampus."
+},
+{
+"pmid": "42999445",
+"year": 2026,
+"journal": "Cognitive Neurodynamics",
+"title": "Altered EEG-derived co-fluctuation structure in disorders of consciousness.",
+"doi": "10.1007/s11571-026-10580-7",
+"mesh": [],
+"abstract": "EEG-derived functional connectivity enables high-temporal-resolution probing of neural mechanisms underlying disorders of consciousness. Unlike stationary connectivity, dynamic connectivity captures fast transient neural coupling; we test co-fluctuation features for quantifying consciousness."
+},
+{
+"pmid": "42988290",
+"year": 2026,
+"journal": "NeuroImage",
+"title": "Brain-heart decoupling in somatic depression: Desynchronization between salience network neuropsychological connectivity and heart rate variability.",
+"doi": "10.1016/j.neuroimage.2026.122331",
+"mesh": [
+"Nerve Net",
+"Autonomic Nervous System",
+"Theta Rhythm",
+"Magnetoencephalography",
+"Heart Rate",
+"Major Depressive Disorder"
+],
+"abstract": "Somatic depression is a distinct subtype of major depressive disorder with poorer treatment response. Interoception relates to internal bodily signals; we examine desynchronization between salience network connectivity and heart rate variability in depressed patients."
+},
+{
+"pmid": "42976437",
+"year": 2026,
+"journal": "Asian Journal of Psychiatry",
+"title": "An fNIRS investigation of cortical responses to expressed emotion in bipolar disorder.",
+"doi": "10.1016/j.ajp.2026.105197",
+"mesh": [
+"Prefrontal Cortex",
+"Temporal Lobe",
+"Spectroscopy, Near-Infrared",
+"Expressed Emotion",
+"Bipolar Disorder"
+],
+"abstract": "High expressed emotion environments are associated with increased relapse in bipolar disorder. We investigated cortical responses to expressed emotion environments in individuals with bipolar disorder using functional near-infrared spectroscopy."
+},
+{
+"pmid": "42971373",
+"year": 2026,
+"journal": "NeuroImage",
+"title": "Same networks, different dynamics: parsimony in auditory cognitive task processing.",
+"doi": "10.1016/j.neuroimage.2026.122308",
+"mesh": [
+"Nerve Net",
+"Cognition",
+"Auditory Perception",
+"Connectome"
+],
+"abstract": "Distinct cognitive states might be supported by dedicated task-specific brain networks or by flexible modulation within shared ones. We hypothesized that language and numerical cognition, matched for sensory modality and attentional demand, engage a common network with different dynamics."
+},
+{
+"pmid": "43068241",
+"year": 2026,
+"journal": "NeuroImage: Reports",
+"title": "EEG biomarkers for neurodegenerative diseases: Machine learning applications and clinical trial insights.",
+"doi": "10.1016/j.ynirp.2026.100428",
+"mesh": [],
+"abstract": "Neurodegenerative diseases are diverse conditions characterised by selective dysfunction and progressive loss of neurons, glial cells and neural networks. EEG biomarkers combined with machine learning are increasingly proposed as accessible markers for diagnosis and trial enrichment."
+},
+{
+"pmid": "42964313",
+"year": 2026,
+"journal": "Journal of Healthcare Informatics Research",
+"title": "Uncertainty Quantification in Machine Learning for Biosignal Applications - A Review.",
+"doi": "10.1007/s41666-026-00249-5",
+"mesh": [],
+"abstract": "Uncertainty quantification has gained traction to improve interpretability and robustness of machine learning predictions. Medical biosignals such as EEG, ECG and EOG are noisy and heterogeneous, making calibrated uncertainty essential for clinical translation."
+},
+{
+"pmid": "42976429",
+"year": 2026,
+"journal": "Injury",
+"title": "Machine learning models with SHAP explanations for predicting neurosurgical intervention and six month functional outcome after traumatic brain injury.",
+"doi": "10.1016/j.injury.2026.113825",
+"mesh": [
+"Prognosis",
+"Glasgow Coma Scale",
+"Glasgow Outcome Scale",
+"Neurosurgical Procedures"
+],
+"abstract": "Admission information can help describe surgical treatment and subsequent functional outcomes following traumatic brain injury. We developed interpretable machine learning models with SHAP explanations for these two tasks in a retrospective cohort."
+},
+{
+"pmid": "42824274",
+"year": 2026,
+"journal": "Cognitive Neurodynamics",
+"title": "A spatial-channel reconstruction guided frequency-time-space deep neural framework for SSVEP-based brain-computer interface EEG decoding.",
+"doi": "10.1007/s11571-026-10565-6",
+"mesh": [],
+"abstract": "Steady-state visual evoked potential based brain-computer interfaces have attracted attention owing to high information transfer rates. We propose a frequency-time-space deep neural framework for SSVEP decoding."
+},
+{
+"pmid": "42777426",
+"year": 2026,
+"journal": "Journal of Clinical Neuroscience",
+"title": "From beta thresholds to learned control: machine learning in adaptive deep brain stimulation.",
+"doi": "10.1016/j.jocn.2026.112308",
+"mesh": [
+"Parkinson Disease",
+"Beta Rhythm",
+"Deep Brain Stimulation",
+"Machine Learning"
+],
+"abstract": "Deep brain stimulation has transformed treatment of Parkinson's disease by modulating pathological brain circuits, yet conventional continuous stimulation cannot adapt to fluctuating symptoms. We review machine learning approaches for adaptive closed-loop stimulation."
+},
+{
+"pmid": "43094100",
+"year": 2026,
+"journal": "Journal of Cachexia, Sarcopenia and Muscle",
+"title": "Potential Role of Amyloid-Beta Accumulation in Skeletal Muscle in Sarcopenia in Ageing and Alzheimer's Disease.",
+"doi": "10.1002/jcsm.70446",
+"mesh": [
+"Muscle, Skeletal",
+"Alzheimer Disease",
+"Oxidative Stress",
+"Sarcopenia",
+"Amyloid beta-Peptides"
+],
+"abstract": "Sarcopenia and Alzheimer's disease share common pathological mechanisms. While amyloid-beta has been detected in peripheral tissues, its role in skeletal muscle atrophy remains largely unexplored; we hypothesized that muscle Aβ accumulation is associated with degenerative pathway activation."
+},
+{
+"pmid": "42981558",
+"year": 2026,
+"journal": "Neurology",
+"title": "Reproductive Lifespan and Hormonal Therapy in Relation to Later-Life Neurovascular Health in Community-Dwelling Older Women.",
+"doi": "10.1212/wnl.0000000000218706",
+"mesh": [
+"Alzheimer Disease",
+"Estrogen Replacement Therapy",
+"Cerebral Small Vessel Diseases",
+"White Matter"
+],
+"abstract": "Women are disproportionately affected by Alzheimer disease, a vulnerability that may relate to estrogen fluctuations across the lifespan. Estrogen has neuroprotective and vasoprotective effects; we examine lifetime estrogen exposure in relation to late-life vascular and neurodegenerative brain changes."
+}
+]
