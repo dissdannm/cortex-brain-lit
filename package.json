@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "pages": "npm run build && node scripts/sync-docs.mjs"
   },
   "dependencies": {
     "@types/three": "^0.187.0",
